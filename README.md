@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36508138/README.md)
 # B(23) = 33
 
 This repository proves that the minimum number of edges in a broadcast graph on 23 vertices is 33. The upper bound comes from an explicit graph. The lower bound combines some short hand arguments with a sequence of computations, with independently checkable exact ILP certificates and reproducible SAT proof generation and checking. The large raw SAT proof files are not included; their historical checker summaries and regeneration inputs are included.
