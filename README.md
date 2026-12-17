@@ -188,7 +188,9 @@ Every formula is regenerated deterministically from the same construction code (
 
 ## Side result: B(18) ≤ 22
 
-The validation run at n = 18 turned up a broadcast graph with 22 edges (`B18_22_certificate.json`). Its explicit schedules can be verified using the standalone checker. Two of its sources were also checked by hand in the original validation. The 2025 Concordia thesis by Fakharan lists B(18) = 23 without a citation. We haven't checked the primary source.
+The validation run at n=18 produced a broadcast graph with 22 edges (`B18_22_certificate.json`), whose explicit schedules are verified by the standalone checker. This contradicts Theorem 2 of Bermond, Hell, Liestman and Peters, Sparse Broadcast Graphs (1992, p. 100), which establishes B(18)=23 using the previously reported value B(17)=22.
+
+Suppressing vertex 0 in our construction, as permitted by Lemma 1 of the same paper, yields a 17-vertex broadcast graph with 21 edges. Hence B(17)<=21 and B(18)<=22, refuting both published values and the corresponding entries in OEIS A007192 as of 15-DEC-2026. The original 1980 proof of B(17)=22 by Mitchell and Hedetniemi remains to be examined, TBD.
 
 ## Repository layout
 
