@@ -1,0 +1,5 @@
+{"n": 10, "m": 11, "lex": true, "result": "UNSAT", "secs": 0.2}
+{"nm": "10 11", "lex": 0, "result": "TIMEOUT 900s"}
+{"n": 10, "m": 12, "lex": true, "result": "SAT", "secs": 0.1}
+{"n": 10, "m": 12, "lex": false, "result": "SAT", "secs": 0.1}
+{"n": 11, "m": 12, "lex": true, "result": "UNSAT", "secs": 0.3}

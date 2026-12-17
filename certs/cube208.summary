@@ -1,0 +1,4 @@
+{"out": "certs/cube208", "result": "UNSAT", "vars": 29360, "clauses": 231961, "solve_s": 0.2}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 1  sizes: 1.4M 1.5M 

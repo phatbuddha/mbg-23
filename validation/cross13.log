@@ -1,0 +1,48 @@
+Traceback (most recent call last):
+  File "crosscheck.py", line 32, in <module>
+    for v in range(n): cnf.append([-D[v][KM]])
+                                   ^^^^^^^^^
+TypeError: bad operand type for unary -: 'NoneType'
+{"vec": {"2": 12, "12": 1}, "result": "TIMEOUT"}
+{"vec": {"2": 11, "7": 2}, "result": "UNSAT", "secs": 0.2}
+{"vec": {"2": 11, "6": 1, "8": 1}, "result": "UNSAT", "secs": 0.6}
+{"vec": {"2": 11, "5": 1, "9": 1}, "result": "UNSAT", "secs": 0.2}
+{"vec": {"2": 10, "5": 2, "6": 1}, "result": "UNSAT", "secs": 0.9}
+{"vec": {"2": 11, "4": 1, "10": 1}, "result": "UNSAT", "secs": 0.1}
+{"vec": {"2": 10, "4": 1, "6": 2}, "result": "UNSAT", "secs": 1.0}
+{"vec": {"2": 10, "4": 1, "5": 1, "7": 1}, "result": "UNSAT", "secs": 1.1}
+{"vec": {"2": 10, "4": 2, "8": 1}, "result": "UNSAT", "secs": 0.8}
+{"vec": {"2": 9, "4": 2, "5": 2}, "result": "UNSAT", "secs": 3.5}
+{"vec": {"2": 9, "4": 3, "6": 1}, "result": "UNSAT", "secs": 3.5}
+{"vec": {"2": 8, "4": 5}, "result": "UNSAT", "secs": 6.8}
+{"vec": {"2": 11, "3": 1, "11": 1}, "result": "UNSAT", "secs": 0.1}
+{"vec": {"2": 10, "3": 1, "6": 1, "7": 1}, "result": "UNSAT", "secs": 1.5}
+{"vec": {"2": 10, "3": 1, "5": 1, "8": 1}, "result": "UNSAT", "secs": 1.8}
+{"vec": {"2": 9, "3": 1, "5": 3}, "result": "UNSAT", "secs": 4.4}
+{"vec": {"2": 10, "3": 1, "4": 1, "9": 1}, "result": "UNSAT", "secs": 0.8}
+{"vec": {"2": 9, "3": 1, "4": 1, "5": 1, "6": 1}, "result": "UNSAT", "secs": 6.6}
+{"vec": {"2": 9, "3": 1, "4": 2, "7": 1}, "result": "UNSAT", "secs": 4.6}
+{"vec": {"2": 8, "3": 1, "4": 3, "5": 1}, "result": "UNSAT", "secs": 16.7}
+{"vec": {"2": 10, "3": 2, "10": 1}, "result": "UNSAT", "secs": 0.2}
+{"vec": {"2": 9, "3": 2, "6": 2}, "result": "UNSAT", "secs": 4.3}
+{"vec": {"2": 9, "3": 2, "5": 1, "7": 1}, "result": "UNSAT", "secs": 5.5}
+{"vec": {"2": 9, "3": 2, "4": 1, "8": 1}, "result": "UNSAT", "secs": 6.4}
+{"vec": {"2": 8, "3": 2, "4": 1, "5": 2}, "result": "UNSAT", "secs": 23.7}
+{"vec": {"2": 8, "3": 2, "4": 2, "6": 1}, "result": "UNSAT", "secs": 21.8}
+{"vec": {"2": 7, "3": 2, "4": 4}, "result": "SAT", "secs": 8.3}
+{"vec": {"2": 9, "3": 3, "9": 1}, "result": "UNSAT", "secs": 1.4}
+{"vec": {"2": 8, "3": 3, "5": 1, "6": 1}, "result": "UNSAT", "secs": 19.4}
+{"vec": {"2": 8, "3": 3, "4": 1, "7": 1}, "result": "UNSAT", "secs": 12.7}
+{"vec": {"2": 7, "3": 3, "4": 2, "5": 1}, "result": "SAT", "secs": 8.3}
+{"vec": {"2": 8, "3": 4, "8": 1}, "result": "UNSAT", "secs": 2.9}
+{"vec": {"2": 7, "3": 4, "5": 2}, "result": "UNSAT", "secs": 64.6}
+{"vec": {"2": 7, "3": 4, "4": 1, "6": 1}, "result": "UNSAT", "secs": 77.4}
+{"vec": {"2": 6, "3": 4, "4": 3}, "result": "SAT", "secs": 2.0}
+{"vec": {"2": 7, "3": 5, "7": 1}, "result": "UNSAT", "secs": 11.9}
+{"vec": {"2": 6, "3": 5, "4": 1, "5": 1}, "result": "UNSAT", "secs": 300.2}
+{"vec": {"2": 6, "3": 6, "6": 1}, "result": "UNSAT", "secs": 66.6}
+{"vec": {"2": 5, "3": 6, "4": 2}, "result": "SAT", "secs": 0.8}
+{"vec": {"2": 5, "3": 7, "5": 1}, "result": "UNSAT", "secs": 148.1}
+{"vec": {"2": 4, "3": 8, "4": 1}, "result": "UNSAT", "secs": 215.5}
+{"vec": {"2": 3, "3": 10}, "result": "UNSAT", "secs": 26.4}
+DONE

@@ -1,0 +1,4 @@
+{"out": "certs/j14c002", "result": "UNSAT", "vars": 27157, "clauses": 214388, "solve_s": 4.0}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 4  sizes: 18M 14M 

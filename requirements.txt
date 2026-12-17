@@ -1,0 +1,6 @@
+# Versions tested for the cleaned release on Python 3.12.
+# The historical solver environment was not recorded.
+numpy==2.3.5
+scipy==1.17.0
+python-sat==1.9.dev27
+six==1.17.0

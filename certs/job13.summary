@@ -1,0 +1,4 @@
+{"out": "certs/job13", "result": "UNSAT", "vars": 27157, "clauses": 214372, "solve_s": 1772.3}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 1609  sizes: 2.0G 4.0G 

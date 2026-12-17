@@ -1,0 +1,4 @@
+{"out": "certs/coverage", "result": "UNSAT", "vars": 10704, "clauses": 88369, "solve_s": 0.2}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 0  sizes: 1.2M 736K 

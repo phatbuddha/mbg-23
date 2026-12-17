@@ -1,0 +1,4 @@
+{"out": "certs/j15c015", "result": "UNSAT", "vars": 29360, "clauses": 231961, "solve_s": 5.9}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 5  sizes: 27M 25M 

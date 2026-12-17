@@ -1,0 +1,83 @@
+{
+ "graph_jobs_direct": [
+  [
+   0,
+   true
+  ],
+  [
+   1,
+   true
+  ],
+  [
+   2,
+   true
+  ],
+  [
+   3,
+   true
+  ],
+  [
+   4,
+   true
+  ],
+  [
+   5,
+   true
+  ],
+  [
+   6,
+   true
+  ],
+  [
+   7,
+   true
+  ],
+  [
+   8,
+   true
+  ],
+  [
+   9,
+   true
+  ],
+  [
+   10,
+   true
+  ],
+  [
+   11,
+   true
+  ],
+  [
+   12,
+   true
+  ],
+  [
+   13,
+   true
+  ]
+ ],
+ "job14_cubes": [
+  64,
+  true,
+  true
+ ],
+ "job15_cubes": [
+  64,
+  true,
+  true
+ ],
+ "last_case_cubes": [
+  448,
+  true,
+  true
+ ],
+ "prop25": [
+  198,
+  true
+ ],
+ "ilp_exact": [
+  91,
+  true
+ ]
+}

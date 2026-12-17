@@ -1,0 +1,4 @@
+{"out": "certs/job2", "result": "UNSAT", "vars": 17723, "clauses": 142068, "solve_s": 1.9}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 2  sizes: 11M 11M 

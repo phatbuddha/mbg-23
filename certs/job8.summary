@@ -1,0 +1,4 @@
+{"out": "certs/job8", "result": "UNSAT", "vars": 17723, "clauses": 142068, "solve_s": 19.5}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 18  sizes: 86M 118M 

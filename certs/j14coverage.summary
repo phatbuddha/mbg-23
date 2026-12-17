@@ -1,0 +1,4 @@
+{"out": "certs/j14coverage", "result": "UNSAT", "vars": 10833, "clauses": 88415, "solve_s": 0.1}
+s VERIFIED
+s VERIFIED UNSAT
+check secs 0  sizes: 184K 600K 
