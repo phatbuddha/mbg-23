@@ -1,5 +1,7 @@
 # B(23) = 33
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421799.svg)](https://doi.org/10.5281/zenodo.25421799)
+
 **A minimum broadcast graph on 23 vertices has exactly 33 edges.**
 
 Lu and Zhang (2000) narrowed B(23) to 33 or 34. We give an explicit 33-edge broadcast graph on 23 vertices, the first such construction we know of. We also give an independent computer-assisted proof that no 32-edge broadcast graph on 23 vertices exists, with machine-checkable certificates for the computational steps.
