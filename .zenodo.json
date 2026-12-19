@@ -1,0 +1,24 @@
+{
+  "title": "B(23) = 33: A Minimum Broadcast Graph on 23 Vertices",
+  "creators": [
+    {
+      "name": "Alvarez, L.C.",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "An explicit minimum broadcast graph on 23 vertices with 33 edges, together with five-round broadcasting schedules from every source and independently executable verification software. Combined with the published lower bound of Lu and Zhang (2000), the construction establishes B(23) = 33. The repository also provides an independent computer-assisted lower-bound argument, including exact integer-programming certificates and a reproducible SAT proof verification pipeline. Independent replication of the full computational lower-bound proof is pending.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "minimum broadcast graphs",
+    "broadcast function",
+    "graph theory",
+    "combinatorics",
+    "network broadcasting",
+    "computational mathematics",
+    "computer-assisted proof",
+    "B(23)"
+  ]
+}
